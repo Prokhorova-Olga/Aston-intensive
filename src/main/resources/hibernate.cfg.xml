@@ -11,9 +11,6 @@
         <property name="hibernate.connection.username">postgres</property>
         <property name="hibernate.connection.password">postgres</property>
 
-        <!-- Диалект SQL -->
-        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
-
         <!-- Генерация схемы(таблиц) -->
         <property name="hibernate.hbm2ddl.auto">update</property>
 
@@ -26,7 +23,7 @@
         <property name="hibernate.c3p0.max_size">20</property>
 
         <!-- Entity-классы -->
-        <mapping class="org.aston_intensiv.module_2.User"/>
+        <mapping class="org.aston_intensiv.module_2.entity.User"/>
 
     </session-factory>
 </hibernate-configuration>
