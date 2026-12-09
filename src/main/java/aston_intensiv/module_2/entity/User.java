@@ -1,4 +1,4 @@
-package org.aston_intensiv.module_2.entity;
+package aston_intensiv.module_2.entity;
 
 import jakarta.persistence.*;
 import org.hibernate.annotations.CreationTimestamp;

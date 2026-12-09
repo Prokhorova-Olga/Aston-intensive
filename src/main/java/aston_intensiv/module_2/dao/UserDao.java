@@ -1,6 +1,6 @@
-package org.aston_intensiv.module_2.dao;
+package aston_intensiv.module_2.dao;
 
-import org.aston_intensiv.module_2.entity.User;
+import aston_intensiv.module_2.entity.User;
 
 import java.util.List;
 import java.util.Optional;

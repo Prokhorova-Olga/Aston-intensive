@@ -23,7 +23,7 @@
         <property name="hibernate.c3p0.max_size">20</property>
 
         <!-- Entity-классы -->
-        <mapping class="org.aston_intensiv.module_2.entity.User"/>
+        <mapping class="aston_intensiv.module_2.entity.User"/>
 
     </session-factory>
 </hibernate-configuration>

@@ -1,7 +1,7 @@
-package org.aston_intensiv.module_2.dao;
+package aston_intensiv.module_2.dao;
 
-import org.aston_intensiv.module_2.HibernateUtil;
-import org.aston_intensiv.module_2.entity.User;
+import aston_intensiv.module_2.HibernateUtil;
+import aston_intensiv.module_2.entity.User;
 import org.hibernate.Session;
 import org.hibernate.Transaction;
 import org.slf4j.Logger;

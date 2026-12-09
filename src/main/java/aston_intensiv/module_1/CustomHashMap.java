@@ -1,4 +1,4 @@
-package org.example.module_1;
+package aston_intensiv.module_1;
 
 import java.util.AbstractMap;
 import java.util.Objects;

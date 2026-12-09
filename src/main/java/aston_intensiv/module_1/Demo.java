@@ -1,4 +1,4 @@
-package org.example.module_1;
+package aston_intensiv.module_1;
 
 public class Demo {
     public static void main(String[] args) {

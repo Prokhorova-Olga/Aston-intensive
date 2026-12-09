@@ -1,10 +1,10 @@
-package org.aston_intensiv.module_2.console;
+package aston_intensiv.module_2.console;
 
-import org.aston_intensiv.module_2.HibernateUtil;
-import org.aston_intensiv.module_2.dao.UserDao;
-import org.aston_intensiv.module_2.dao.UserDaoImpl;
-import org.aston_intensiv.module_2.entity.User;
-import org.aston_intensiv.module_2.service.UserService;
+import aston_intensiv.module_2.HibernateUtil;
+import aston_intensiv.module_2.dao.UserDao;
+import aston_intensiv.module_2.dao.UserDaoImpl;
+import aston_intensiv.module_2.entity.User;
+import aston_intensiv.module_2.service.UserService;
 
 import java.util.InputMismatchException;
 import java.util.List;

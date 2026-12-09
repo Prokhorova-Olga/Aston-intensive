@@ -1,4 +1,4 @@
-package org.aston_intensiv.module_2;
+package aston_intensiv.module_2;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.boot.MetadataSources;
